@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #000000;
+  color: #f5c542;
+  font-family: 'Arial', sans-serif;
+}
+
+a {
+  color: #f5c542;
+  text-decoration: none;
+}
+a:hover {
+  color: #ffe08a;
+}

@@ -1,0 +1,25 @@
+    ul {
+         list-style: none;
+          padding: 0;
+         }
+    li { 
+        margin-bottom: 20px;
+        padding: 10px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 6px;
+     }
+    h3 {
+         margin: 0 0 5px;
+          color: #fff;
+         }
+    p {
+         margin: 0 0 5px;
+          color: #eaeaea;
+         }
+    small { 
+        color: #ccc;
+     }
+     h2{
+        font-size: 48px;
+        color:#ffca28;
+     }

@@ -1,0 +1,47 @@
+.title {
+  text-align: center;
+  color: #ffcc00;
+  margin-top: 40px;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.card {
+  background: #111;
+  color: #f2f2f2;
+  width: 60%;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.2);
+  text-align: center;
+}
+
+h2 {
+  color: #ffcc00;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.welcome {
+  margin-bottom: 20px;
+}
+
+.about {
+  margin: 20px 0;
+  color: #dddddd;
+}
+
+.back {
+  background-color: #ffcc00;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.back:hover {
+  background-color: #ffdb4d;
+}

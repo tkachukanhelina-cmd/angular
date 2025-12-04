@@ -1,0 +1,44 @@
+form{
+    display:grid;
+    gap:15px;
+    max-width: 280px;
+    margin-left: 42%;
+  
+}
+input{
+    padding-top: 6px;
+    border-radius: 12px;
+    border: 1px solid rgb(4, 4, 83);
+}
+label{
+    font-size: 24px;
+    color: aliceblue;
+}
+h2{
+    font-size: 48px;
+    color: aliceblue;
+    margin-left: 47%;
+      margin-top: 100px;
+
+}
+button{
+    border: 1px solid rgb(4, 4, 83);
+    border-radius: 12px;
+    background-color: rgb(4, 4, 83);
+    color: aliceblue;
+    text-align: center;
+    padding-top:10px ;
+    padding-bottom: 10px;
+
+}
+button:hover{
+    background-color: rgb(226, 226, 247);
+    color:rgb(4, 4, 83);
+   
+}
+input[type="text"],
+input[type="password"] {
+  font-size: 18px;      /* більші букви */
+  padding: 10px 14px;   /* більше відступів всередині */
+  border-radius: 6px;
+}

@@ -1,0 +1,9 @@
+ <header class="bar">
+      <nav class="nav">
+        <a routerLink="/">Home</a>
+        <a routerLink="/news">News</a>
+        <a routerLink="/profile">Profile</a>
+      </nav>
+      <button *ngIf="auth.isLoggedIn(); else login" (click)="logout()" class="logout">Logout</button>
+      <ng-template #login><a class = "login"routerLink="/login">Login</a></ng-template>
+    </header>

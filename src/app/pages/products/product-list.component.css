@@ -1,0 +1,16 @@
+.product-card {
+  background: var(--bg-light-dark);
+  border: 1px solid var(--gold);
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold-light);
+}
+
+.product-card h3 {
+  color: var(--gold);
+}

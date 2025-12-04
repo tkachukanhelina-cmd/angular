@@ -1,0 +1,8 @@
+<h2>Каталог курсів</h2>
+
+<div class="product" *ngFor="let product of products">
+  <h3>{{ product.name }}</h3>
+  <p>{{ product.description }}</p>
+  <p><b>{{ product.price }} грн</b></p>
+  <button (click)="goToDetails(product.id)">Деталі</button>
+</div>

@@ -1,0 +1,15 @@
+<h2>Login</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <label>Username
+    <input formControlName="username" />
+  </label>
+  <label>Password
+    <input type="password" formControlName="password" />
+  </label>
+  <button type="submit">Sign in</button>
+</form>
+
+<p *ngIf="error" style="color:#c00">
+  Ім'я користувача або пароль введені невірно
+</p>
